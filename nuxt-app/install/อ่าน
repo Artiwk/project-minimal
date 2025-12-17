@@ -1,0 +1,6 @@
+สร้างโปรเจกต์ Nuxt 3
+ - npx nuxi init nuxt-app
+ - cd nuxt-app
+ - npm install express cors dotenv jsonwebtoken multer express-fileupload mysql2
+ - npx nuxi@latest module add tailwindcss
+   - ไปเพิ่มในcss @import "tailwindcss";
